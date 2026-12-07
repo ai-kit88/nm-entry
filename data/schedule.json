@@ -1,14 +1,6 @@
 {
- "generated_at": "2026-12-06T11:07:12+09:00",
+ "generated_at": "2026-12-07T11:19:03+09:00",
  "events": [
-  {
-   "date": "2026-12-06",
-   "time": "13:00",
-   "name": "だんだん",
-   "url": "https://nm2014.jp/shibu/mt237119/",
-   "area": "島根県",
-   "stars": 0
-  },
   {
    "date": "2026-12-07",
    "time": "10:00",
@@ -4795,21 +4787,6 @@
   }
  ],
  "details": {
-  "https://nm2014.jp/shibu/mt237119/": {
-   "date": "2026-12-06",
-   "station": "松江",
-   "deadline_text": "24時間前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 1,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform?usp=publish-editor"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform?usp=publish-editor",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform?usp=publish-editor"
-  },
   "https://nm2014.jp/shibu/mt237120/": {
    "date": "2026-12-07",
    "deadline_text": "2日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
@@ -13520,112 +13497,6 @@
   }
  },
  "forms": {
-  "https://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform?usp=publish-editor": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform",
-   "fields": [
-    {
-     "title": "ニーズマッチ会員ID（数字のみ）",
-     "type": 0,
-     "entry": 2092238618,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "ニーズマッチ所属支部名 （支部役員の方は運営をしている支部名を入力ください）",
-     "type": 0,
-     "entry": 1113670374,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "姓（例：島根）",
-     "type": 0,
-     "entry": 1179154783,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "名（例：広）",
-     "type": 0,
-     "entry": 275747144,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "ふりがな（例：しまね　ひろし）",
-     "type": 0,
-     "entry": 676551321,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "会員属性",
-     "type": 4,
-     "entry": 479301265,
-     "required": true,
-     "options": [
-      "主催",
-      "幹事・幹事候補",
-      "事務局長",
-      "準役員",
-      "会員"
-     ]
-    },
-    {
-     "title": "参加日をお選びください。",
-     "type": 2,
-     "entry": 1753222212,
-     "required": true,
-     "options": [
-      "2026年11月1日(日)13:00～15:00 第２回",
-      "2026年12月6日(日)13:00～15:00 第３回",
-      "2027年1月10日(日)13:00～15:00 第４回（※第二週目に変更しています！）"
-     ]
-    },
-    {
-     "title": "会社名（屋号・ビジネスネームなど）",
-     "type": 0,
-     "entry": 588393791,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "業種",
-     "type": 0,
-     "entry": 2109138769,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "業務内容",
-     "type": 1,
-     "entry": 1916459183,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "希望紹介先 （繋がりたい方。業界／業種／職種／専門家／お客様のイメージ）",
-     "type": 1,
-     "entry": 1777633214,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "電話番号（参加者名簿には記載されません）",
-     "type": 0,
-     "entry": 94429105,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "Facebookアカウント（ 主催、幹事、事務局長のいずれかとFacebookで繋がっている方は不要です  ）",
-     "type": 0,
-     "entry": 1418094469,
-     "required": false,
-     "options": []
-    }
-   ]
-  },
   "https://forms.gle/T88eE5CjcE84Rniq6": {
    "action": "https://docs.google.com/forms/d/e/1FAIpQLSfuOWcEHaVBcfo5-oZ6fk99ISygP7vkt-Cyk_QanAGYzZ0dUg/viewform",
    "fields": [
@@ -28635,6 +28506,112 @@
       "はい、お願いします！",
       "いいえ、遠慮します。"
      ]
+    }
+   ]
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform?usp=publish-editor": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLSe_V4rMPLLwkYsFlOehjONHKsSCGgN-XE8XXR0_8sf0KUFIVQ/viewform",
+   "fields": [
+    {
+     "title": "ニーズマッチ会員ID（数字のみ）",
+     "type": 0,
+     "entry": 2092238618,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "ニーズマッチ所属支部名 （支部役員の方は運営をしている支部名を入力ください）",
+     "type": 0,
+     "entry": 1113670374,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "姓（例：島根）",
+     "type": 0,
+     "entry": 1179154783,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "名（例：広）",
+     "type": 0,
+     "entry": 275747144,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "ふりがな（例：しまね　ひろし）",
+     "type": 0,
+     "entry": 676551321,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "会員属性",
+     "type": 4,
+     "entry": 479301265,
+     "required": true,
+     "options": [
+      "主催",
+      "幹事・幹事候補",
+      "事務局長",
+      "準役員",
+      "会員"
+     ]
+    },
+    {
+     "title": "参加日をお選びください。",
+     "type": 2,
+     "entry": 1753222212,
+     "required": true,
+     "options": [
+      "2026年11月1日(日)13:00～15:00 第２回",
+      "2026年12月6日(日)13:00～15:00 第３回",
+      "2027年1月10日(日)13:00～15:00 第４回（※第二週目に変更しています！）"
+     ]
+    },
+    {
+     "title": "会社名（屋号・ビジネスネームなど）",
+     "type": 0,
+     "entry": 588393791,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "業種",
+     "type": 0,
+     "entry": 2109138769,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "業務内容",
+     "type": 1,
+     "entry": 1916459183,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "希望紹介先 （繋がりたい方。業界／業種／職種／専門家／お客様のイメージ）",
+     "type": 1,
+     "entry": 1777633214,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "電話番号（参加者名簿には記載されません）",
+     "type": 0,
+     "entry": 94429105,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "Facebookアカウント（ 主催、幹事、事務局長のいずれかとFacebookで繋がっている方は不要です  ）",
+     "type": 0,
+     "entry": 1418094469,
+     "required": false,
+     "options": []
     }
    ]
   },
