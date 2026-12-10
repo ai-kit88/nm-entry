@@ -1,78 +1,6 @@
 {
- "generated_at": "2026-12-09T14:21:50+09:00",
+ "generated_at": "2026-12-10T18:14:27+09:00",
  "events": [
-  {
-   "date": "2026-12-09",
-   "time": "10:00",
-   "name": "火の国ブレイクスルー",
-   "url": "https://nm2014.jp/shibu/mt237779/",
-   "area": "ネット",
-   "stars": 0
-  },
-  {
-   "date": "2026-12-09",
-   "time": "10:00",
-   "name": "こどもみらい",
-   "url": "https://nm2014.jp/shibu/mt237780/",
-   "area": "ネット(岡山)",
-   "stars": 2
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:00",
-   "name": "pinkelephant",
-   "url": "https://nm2014.jp/shibu/mt237781/",
-   "area": "大阪府",
-   "stars": 1
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:30",
-   "name": "ブルーム",
-   "url": "https://nm2014.jp/shibu/mt237782/",
-   "area": "宮城県",
-   "stars": 2
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:00",
-   "name": "ストレート",
-   "url": "https://nm2014.jp/shibu/mt237783/",
-   "area": "神奈川県",
-   "stars": 1
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:00",
-   "name": "ラブフォーティー",
-   "url": "https://nm2014.jp/shibu/mt237784/",
-   "area": "東京都",
-   "stars": 2
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:00",
-   "name": "アナザー",
-   "url": "https://nm2014.jp/shibu/mt237785/",
-   "area": "東京都",
-   "stars": 5
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:00",
-   "name": "イスルク",
-   "url": "https://nm2014.jp/shibu/mt237786/",
-   "area": "東京都",
-   "stars": 1
-  },
-  {
-   "date": "2026-12-09",
-   "time": "17:30",
-   "name": "十勝不敗",
-   "url": "https://nm2014.jp/shibu/mt237787/",
-   "area": "北海道",
-   "stars": 0
-  },
   {
    "date": "2026-12-10",
    "time": "10:00",
@@ -4611,139 +4539,6 @@
   }
  ],
  "details": {
-  "https://nm2014.jp/shibu/mt237779/": {
-   "date": "2026-12-09",
-   "deadline_text": "当日の相談可\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 0,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://www.reservestock.jp/page/consecutive_events/12579"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://www.reservestock.jp/page/consecutive_events/12579",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "form",
-   "apply_target": "https://www.reservestock.jp/page/consecutive_events/12579"
-  },
-  "https://nm2014.jp/shibu/mt237780/": {
-   "date": "2026-12-09",
-   "deadline_text": "2日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 2,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://forms.gle/QVdb8QrdgdtyLizeA"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://forms.gle/QVdb8QrdgdtyLizeA",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://forms.gle/QVdb8QrdgdtyLizeA"
-  },
-  "https://nm2014.jp/shibu/mt237781/": {
-   "date": "2026-12-09",
-   "station": "扇町",
-   "deadline_text": "5日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 5,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://forms.gle/Lnprp1FJYujhrMyw9"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://forms.gle/Lnprp1FJYujhrMyw9",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://forms.gle/Lnprp1FJYujhrMyw9"
-  },
-  "https://nm2014.jp/shibu/mt237782/": {
-   "date": "2026-12-09",
-   "station": "仙台",
-   "deadline_text": "5日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 5,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/edit"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/edit",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/edit"
-  },
-  "https://nm2014.jp/shibu/mt237783/": {
-   "date": "2026-12-09",
-   "station": "川崎",
-   "deadline_text": "当日の相談可\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 0,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://ws.formzu.net/fgen/S9032432/?fbclid=IwAR0nx_ZAHHFtZKxjB-mAsKyySvrK6m52zeNFno2lyPqkUTXOQ7k8krF0VnE"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://ws.formzu.net/fgen/S9032432/?fbclid=IwAR0nx_ZAHHFtZKxjB-mAsKyySvrK6m52zeNFno2lyPqkUTXOQ7k8krF0VnE",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "form",
-   "apply_target": "https://ws.formzu.net/fgen/S9032432/?fbclid=IwAR0nx_ZAHHFtZKxjB-mAsKyySvrK6m52zeNFno2lyPqkUTXOQ7k8krF0VnE"
-  },
-  "https://nm2014.jp/shibu/mt237784/": {
-   "date": "2026-12-09",
-   "station": "恵比寿",
-   "deadline_text": "24時間前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 1,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://forms.gle/M1bv767zQURLGyzG8"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://forms.gle/M1bv767zQURLGyzG8",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://forms.gle/M1bv767zQURLGyzG8"
-  },
-  "https://nm2014.jp/shibu/mt237785/": {
-   "date": "2026-12-09",
-   "station": "吉祥寺",
-   "deadline_text": "3日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 3,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform"
-  },
-  "https://nm2014.jp/shibu/mt237786/": {
-   "date": "2026-12-09",
-   "station": "宝町",
-   "deadline_text": "当日の相談可\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 0,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://forms.gle/cpytKDVKZ3Sfw7KR9"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://forms.gle/cpytKDVKZ3Sfw7KR9",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://forms.gle/cpytKDVKZ3Sfw7KR9"
-  },
-  "https://nm2014.jp/shibu/mt237787/": {
-   "date": "2026-12-09",
-   "station": "帯広",
-   "deadline_text": "2日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 2,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://forms.gle/RKPfvJ8jamSkVzTL7"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://forms.gle/RKPfvJ8jamSkVzTL7",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://forms.gle/RKPfvJ8jamSkVzTL7"
-  },
   "https://nm2014.jp/shibu/mt237788/": {
    "date": "2026-12-10",
    "deadline_text": "2日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
@@ -13001,799 +12796,6 @@
   }
  },
  "forms": {
-  "https://forms.gle/QVdb8QrdgdtyLizeA": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLScyqg32DCrp3APFei6Ww1BKt-FpbB2zylAVWWGMq-1rMfMiIQ/viewform",
-   "fields": [
-    {
-     "title": "姓（漢字）",
-     "type": 0,
-     "entry": 1218484217,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "名（漢字）",
-     "type": 0,
-     "entry": 258178974,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お名前（ふりがな）",
-     "type": 0,
-     "entry": 1105181293,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "申し込み参加日",
-     "type": 4,
-     "entry": 110156010,
-     "required": true,
-     "options": [
-      "【第17回】2026年9月9日（水）10:00～12:00（申込〆切：9/7（月）23:59）",
-      "【第18回】2026年10月14日（水）10:00～12:00（申込〆切：10/12（月）23:59）",
-      "【第19回】2026年11月11日（水）10:00～12:00（申込〆切：11/9（月）23:59）",
-      "【第20回】2026年12月9日（水）10:00～12:00（申込〆切：12/7（月）23:59）"
-     ]
-    },
-    {
-     "title": "【ゲスト参加の方へ】招待者のお名前をご記入ください。",
-     "type": 0,
-     "entry": 2130679527,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "【ニーズマッチ会員のみ】ニーズマッチ会員ID（数字のみ)",
-     "type": 0,
-     "entry": 1585893947,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "【ニーズマッチ会員のみ】ニーズマッチ所属支部名（支部役員の方は運営をしている支部名を入力ください）",
-     "type": 0,
-     "entry": 269278142,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "【ニーズマッチ会員のみ】会員属性",
-     "type": 4,
-     "entry": 1054133444,
-     "required": false,
-     "options": [
-      "会員",
-      "準役員",
-      "主催",
-      "幹事",
-      "事務局長"
-     ]
-    },
-    {
-     "title": "会社名（屋号、ビジネスネームなど）",
-     "type": 0,
-     "entry": 1837471274,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "業種・仕事内容（飲食業、講師業、士業などわかりやすい言葉でお願いします）",
-     "type": 0,
-     "entry": 1805393496,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "希望紹介先\nどのような方（業種、業界、職種、お客様のイメージ）とつながりたいですか？例えば、「起業1年目の個人事業主」など具体的に記載していただくとより紹介が出やすくなります。",
-     "type": 1,
-     "entry": 1738773135,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "FacebookのURL （もしくはアカウント名など、検索できるもの）※既に主催、事務局長のいずれかとFacebookで繋がっている方は不要です）\nニーズマッチではFacebookのメッセンジャー機能を使って連絡を行います。\n主催または事務局長とFacebookでお友達になってください。",
-     "type": 0,
-     "entry": 1781667907,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "禁止事項とキャンセルポリシーについて\n【禁止事項】　 ※以下はニーズマッチでお会いした方に後日の案内も禁止\n（1）MLM、ネットワークビジネスの代理店募集、商品説明\n（2）FX、先物取引、金融商品全般（※金融商品を扱えるのは、幹事の方（保険）の方のみとご理解ください） \n\n【キャンセルポリシー】\n月例会の3日前までであればキャンセル料金はかかりません。開催日時まで残り48時間を切ったタイミングで100%のキャンセル料金が発生します。（ただし体調不良などやむを得ない場合を除く）",
-     "type": 2,
-     "entry": 1504364441,
-     "required": true,
-     "options": [
-      "確認しました"
-     ]
-    }
-   ]
-  },
-  "https://forms.gle/Lnprp1FJYujhrMyw9": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLSdjM-1qlyrs3bJ8H3bN9od7L554WBUBRAQF0U5tprCxMl7TlA/viewform",
-   "fields": [
-    {
-     "title": "開催日",
-     "type": 4,
-     "entry": 1035060768,
-     "required": true,
-     "options": [
-      "2026/11/11",
-      "2026/12/09"
-     ]
-    },
-    {
-     "title": "ニーズマッチＩＤ",
-     "type": 0,
-     "entry": 995308934,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お名前　【姓】",
-     "type": 0,
-     "entry": 1761185162,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お名前　【名】",
-     "type": 0,
-     "entry": 1163055992,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "フリガナ（カタカナ）",
-     "type": 0,
-     "entry": 648940615,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "所属支部または主催支部",
-     "type": 2,
-     "entry": 1635963646,
-     "required": true,
-     "options": [
-      "ゲスト（ゲスト参加は合計2回までです）",
-      "pink elephant支部",
-      "商売繁盛支部",
-      "やまとなにわともあれ支部",
-      "トライスター支部"
-     ]
-    },
-    {
-     "title": "属性",
-     "type": 3,
-     "entry": 1211697822,
-     "required": true,
-     "options": [
-      "会員",
-      "準役員",
-      "役員",
-      "幹事候補",
-      "ゲスト",
-      "不明"
-     ]
-    },
-    {
-     "title": "ご紹介者",
-     "type": 0,
-     "entry": 737185730,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "会社名（屋号）",
-     "type": 2,
-     "entry": 412663034,
-     "required": true,
-     "options": [
-      "前回と同じ"
-     ]
-    },
-    {
-     "title": "業種",
-     "type": 2,
-     "entry": 1402888101,
-     "required": true,
-     "options": [
-      "前回と同じ"
-     ]
-    },
-    {
-     "title": "業種詳細",
-     "type": 2,
-     "entry": 1841634738,
-     "required": true,
-     "options": [
-      "前回と同じ"
-     ]
-    },
-    {
-     "title": "希望提携先",
-     "type": 2,
-     "entry": 861097520,
-     "required": true,
-     "options": [
-      "前回と同じ"
-     ]
-    },
-    {
-     "title": "携帯電話 ※参加者名簿に記載されません",
-     "type": 0,
-     "entry": 1054501570,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "懇親会参加（13：15～14：30）",
-     "type": 2,
-     "entry": 1323530847,
-     "required": true,
-     "options": [
-      "月例会＆懇親会※懇親会費は当日現金払いで領収書を発行します",
-      "月例会のみ※役員への事前連絡をお願いします"
-     ]
-    },
-    {
-     "title": "Facebookアカウント",
-     "type": 0,
-     "entry": 23745680,
-     "required": true,
-     "options": []
-    }
-   ]
-  },
-  "https://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/edit": {
-   "action": "https://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/viewform",
-   "fields": [
-    {
-     "title": "ゲストの方はご一読ください。\n【ゲスト参加される方へ】NM月例会（2025.6-）\n　\nゲストの方のお申込みはこちら\n\nhttps://nm2014.jp/guest/",
-     "type": 0,
-     "entry": 207741050,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "お名前（ふりがな）",
-     "type": 0,
-     "entry": 2005620554,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "業種",
-     "type": 0,
-     "entry": 1675840988,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "ニーズマッチID\nNM-○○○○",
-     "type": 1,
-     "entry": 1065046570,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "所属支部名",
-     "type": 0,
-     "entry": 1166974658,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "属性",
-     "type": 3,
-     "entry": 839337160,
-     "required": true,
-     "options": [
-      "支部統括",
-      "主催",
-      "幹事",
-      "事務局長",
-      "準会員",
-      "会員",
-      "その他"
-     ]
-    },
-    {
-     "title": "10月14日（水）１４：３０～１６：３０",
-     "type": 2,
-     "entry": 1206802945,
-     "required": true,
-     "options": [
-      "参加",
-      "不参加",
-      "見学"
-     ]
-    },
-    {
-     "title": "懇親会（税込4,000円）※キャンセルは3日前まで。それ以降はキャンセル料が発生します。",
-     "type": 2,
-     "entry": 487070755,
-     "required": true,
-     "options": [
-      "出席",
-      "欠席"
-     ]
-    },
-    {
-     "title": "紹介者",
-     "type": 0,
-     "entry": 238961367,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "facebookページアドレス",
-     "type": 0,
-     "entry": 500521388,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "受講済み研修　※会員は☆印は必須となっております。ご自身のビジネスにプラスになりますので、ぜひお早めにご受講されますことをお勧めいたします。",
-     "type": 4,
-     "entry": 1996100747,
-     "required": false,
-     "options": [
-      "☆スタートアップ研修",
-      "☆商談研修",
-      "☆フロントエンド研修",
-      "☆テーブルリーダー研修",
-      "支部集客研修",
-      "運営研修",
-      "Webマーケティング研修"
-     ]
-    },
-    {
-     "title": "交流、商談、取引エピソードなど",
-     "type": 1,
-     "entry": 1538168665,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "今後の例会参加予定（毎月第２水曜日\n１４：３０～１６：３０ ）\nご入力いただきましたら、出席扱いとさせていただきます。よろしくお願いいたします。",
-     "type": 4,
-     "entry": 73043849,
-     "required": false,
-     "options": [
-      "11月11日"
-     ]
-    }
-   ]
-  },
-  "https://forms.gle/M1bv767zQURLGyzG8": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLScESIAg-9vlZ1xA7jCinkWA73T7bcCyPJEW7LE9XjUPvJ768w/viewform",
-   "fields": [
-    {
-     "title": "参加希望日時（時間はすべて15:00～17:00)",
-     "type": 4,
-     "entry": 1079069748,
-     "required": true,
-     "options": [
-      "11月11日",
-      "12月9日",
-      "1月13日",
-      "2月10日",
-      "3月10日",
-      "4月14日"
-     ]
-    },
-    {
-     "title": "お名前（ビジネスネーム可）",
-     "type": 0,
-     "entry": 2092238618,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "フリガナ",
-     "type": 0,
-     "entry": 1166017377,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "Facebookアカウント\n（参加者用スレッドへご招待いたします。主催者より友達申請をさせていただきます。岡崎と繋がっている方は不要）",
-     "type": 0,
-     "entry": 1551113071,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "ニーズマッチ会員番号\n（不明の方は「不明」とご記入下さい）",
-     "type": 0,
-     "entry": 479301265,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "所属支部\n（記載例：〇〇支部会員）",
-     "type": 0,
-     "entry": 1534796285,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "役員をしている支部\n（運営されている支部がある方のみ。記載例：〇〇支部事務局長、〇〇支部主催）",
-     "type": 0,
-     "entry": 776986870,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "見学参加の方はチェックを入れてください\n【見学について】\n※テーブルに入らずに見学のみです。幹事が登録されている支部を保険の方が雰囲気を見たい、2回以上他支部に参加したが支部を入会する支部が決められない方のための制度です。",
-     "type": 4,
-     "entry": 1370904156,
-     "required": false,
-     "options": [
-      "見学参加です"
-     ]
-    },
-    {
-     "title": "会社名（屋号）",
-     "type": 0,
-     "entry": 1401317052,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "業種",
-     "type": 0,
-     "entry": 1462192443,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "業務内容（300文字以内で、できるだけ具体的にご記載ください）",
-     "type": 1,
-     "entry": 1242526853,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "希望紹介先（直接的な顧客候補、協業可能な方をご記載ください）※連続でご参加の場合は先月と同じでも可！",
-     "type": 1,
-     "entry": 271815604,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "ラブフォーティー支部では「ドタキャンしない文化」を大切にしております。定例会開催日時より48時間以内での参加キャンセルは極力お控えください。（ただしご家庭の事情や体調面、緊急を要す場合もあるかと思いますのでその際は主催または事務局まで直接ご連絡ください）\n※48時間以内のキャンセルの場合、ニーズマッチ本部の定めるキャンセル料が発生します。",
-     "type": 2,
-     "entry": 559059626,
-     "required": true,
-     "options": [
-      "確認しました"
-     ]
-    },
-    {
-     "title": "懇親会（17:00過ぎ～19:00頃）参加費￥5,000前後(飲み放題)",
-     "type": 4,
-     "entry": 1540716890,
-     "required": false,
-     "options": [
-      "参加",
-      "不参加",
-      "懇親会のみ"
-     ]
-    },
-    {
-     "title": "ランチ会（12:30～14:30）参加費：ご自身の飲食代",
-     "type": 4,
-     "entry": 1969001636,
-     "required": false,
-     "options": [
-      "参加",
-      "不参加",
-      "ランチ会のみ"
-     ]
-    },
-    {
-     "title": "お問い合わせ等\n（ご質問やご連絡事項等ございましたら、ご記入下さい）",
-     "type": 0,
-     "entry": 1876775067,
-     "required": false,
-     "options": []
-    }
-   ]
-  },
-  "https://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform",
-   "fields": [
-    {
-     "title": "参加希望日（毎月第2水曜日 15:00~17:00）",
-     "type": 4,
-     "entry": 1224288953,
-     "required": true,
-     "options": [
-      "2026年11月11日水（リアル＠吉祥寺）",
-      "2026年12月9日水（リアル＠吉祥寺）",
-      "2027年1月13日水（リアル＠吉祥寺）"
-     ]
-    },
-    {
-     "title": "NM ID会員番号（必ずご記入ください）　※NM〇〇〇〇←数字が入ります。本部からのメールに記載されています。NMを入れず、数字のみでご記入ください",
-     "type": 0,
-     "entry": 149688473,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "姓",
-     "type": 0,
-     "entry": 1380684319,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "名",
-     "type": 0,
-     "entry": 1874495284,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "ふりがな",
-     "type": 0,
-     "entry": 1631241017,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "所属支部名",
-     "type": 0,
-     "entry": 672266626,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "属性",
-     "type": 2,
-     "entry": 615381268,
-     "required": true,
-     "options": [
-      "アナザー支部準役員",
-      "アナザー支部会員",
-      "他支部役員",
-      "他支部準役員",
-      "他支部会員"
-     ]
-    },
-    {
-     "title": "Facebookのアカウント　例：https://www.facebook.com/yuki.asakura.35/　 　\n役員からお友達申請させていただきます。分からない場合は登録名をお書きください",
-     "type": 0,
-     "entry": 1203147369,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "電話番号",
-     "type": 0,
-     "entry": 2110208635,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "会社名（または屋号）",
-     "type": 0,
-     "entry": 1632244191,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "業種　※できるだけ詳細がわかるような表記を推奨いたします。例）オンラインマーケティングコンサルタント",
-     "type": 0,
-     "entry": 744000470,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "懇親会への参加（当日現金でお支払いください。お釣りがないようにご準備ください）　※懇親会については今月のみ。来月以降は追って確認させていただきます",
-     "type": 2,
-     "entry": 248310250,
-     "required": true,
-     "options": [
-      "参加 4,000円",
-      "不参加"
-     ]
-    },
-    {
-     "title": "キャンセルポリシーに同意する　　月例会・懇親会の3日前まであればキャンセル料金はかかりません。月例会、懇親会ともに、開催日時まで残り48時間以内の場合は100%のキャンセル料金が発生します",
-     "type": 2,
-     "entry": 1421543851,
-     "required": true,
-     "options": [
-      "同意しました"
-     ]
-    }
-   ]
-  },
-  "https://forms.gle/cpytKDVKZ3Sfw7KR9": null,
-  "https://forms.gle/RKPfvJ8jamSkVzTL7": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfsI68jjIAOrFY_-ihfODFnSALJkX6EV69aeKhcCJ2Wi0qttA/viewform",
-   "fields": [
-    {
-     "title": "会員ID（ゲスト様は「ゲスト」とご記入ください）",
-     "type": 0,
-     "entry": 667832051,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お名前",
-     "type": 0,
-     "entry": 347022658,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お名前（ふりがな）",
-     "type": 0,
-     "entry": 1800623726,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "所属支部（ゲスト様は「紹介者のお名前」をご記入下さい）",
-     "type": 0,
-     "entry": 1885397527,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "属性（入会前の方は、ゲストになります。）",
-     "type": 3,
-     "entry": 1324794098,
-     "required": true,
-     "options": [
-      "主催",
-      "幹事",
-      "事務局長",
-      "準役員",
-      "会員",
-      "ゲスト",
-      "見学"
-     ]
-    },
-    {
-     "title": "参加日時",
-     "type": 4,
-     "entry": 1014651819,
-     "required": true,
-     "options": [
-      "2026/11/11㈬17:30～19:30",
-      "2026/12/9㈬17:30～19:30",
-      "2027/1/13㈬17:30～19:30"
-     ]
-    },
-    {
-     "title": "FacebookプロフィールURL",
-     "type": 0,
-     "entry": 1377230354,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "あなたのお仕事",
-     "type": 0,
-     "entry": 2085536248,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "『今回の参加目的の1番目の理由』は、どれに近いですか？",
-     "type": 2,
-     "entry": 710569586,
-     "required": true,
-     "options": [
-      "人脈づくり",
-      "選択肢直接的集客（セミナーやイベント・商品の告知や宣伝）",
-      "交流会に慣れること",
-      "テストマーケティング",
-      "協業出来る仲間探し",
-      "活動地域の拡大（自分が住んでいるのと違うエリアの方と知り合いたい）"
-     ]
-    },
-    {
-     "title": "『その次の理由』は、どれに近いですか？",
-     "type": 2,
-     "entry": 1263878402,
-     "required": true,
-     "options": [
-      "人脈づくり",
-      "選択肢直接的集客（セミナーやイベント・商品の告知や宣伝）",
-      "交流会に慣れること",
-      "テストマーケティング",
-      "協業出来る仲間探し",
-      "活動地域の拡大（自分が住んでいるのと違うエリアの方と知り合いたい）"
-     ]
-    },
-    {
-     "title": "その上で、今回のテーブルでどんな方と繋がれたら嬉しいですか？（例１：弁護士　例２：30代女性　例３：マンガ好きな方）",
-     "type": 0,
-     "entry": 1551649346,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "ご参加を決めた理由を教えてください",
-     "type": 2,
-     "entry": 74580506,
-     "required": true,
-     "options": [
-      "①佐々木に誘われた",
-      "②東海林に誘われた",
-      "③工藤に誘われた",
-      "④まだ参加したことがなかったから。",
-      "⑤以前参加してよかったから。",
-      "⑥知人からオススメされた。"
-     ]
-    },
-    {
-     "title": "『⑤以前参加してよかったから』を選んだ方、それはどのような点ですか？（複数可）",
-     "type": 4,
-     "entry": 474909619,
-     "required": true,
-     "options": [
-      "会のコンセプトに共感した。",
-      "主催&事務局長のコンビプレーが良かった。",
-      "仕事に繋がった。",
-      "繋がりたい人と出会えた。",
-      "定例会後のフォローがよかった。"
-     ]
-    },
-    {
-     "title": "『⑥知人からオススメされた』を選んだ方、どなたからの紹介ですか？",
-     "type": 0,
-     "entry": 799941192,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "当支部では「1on1シートの提出」を必須とさせていただいております。提出は定例会3日前（日曜日）の18時までに提出をお願い致します。ダウンロードはこちら→https://nm2014.jp/onetopi/",
-     "type": 2,
-     "entry": 1118811900,
-     "required": true,
-     "options": [
-      "確認しました"
-     ]
-    },
-    {
-     "title": "月例会後の懇親会に参加しますか？",
-     "type": 2,
-     "entry": 122795942,
-     "required": true,
-     "options": [
-      "参加します🍻",
-      "残念ながら不参加です"
-     ]
-    },
-    {
-     "title": "皆様は“ビジネスマン”です！！ \n お互いに有意義な時間にしていきたいので、当日は以下を守れる方にご参加いただいてます。\n①遅刻がないよう5分前に受付終了ください（受付は17:15から可能）\n②明らかな二日酔いでのご参加はお控えください\n③途中離席はお控えいただいております",
-     "type": 2,
-     "entry": 187409033,
-     "required": true,
-     "options": [
-      "承知しました。",
-      "出来ないかも...➡参加ではなく、見学が可能です"
-     ]
-    },
-    {
-     "title": "コメント・ご質問（ゲスト様は、不安な点があればお書きください）",
-     "type": 1,
-     "entry": 1585623408,
-     "required": false,
-     "options": []
-    }
-   ]
-  },
   "https://forms.gle/xKK37TzLzYhpPVFw7": {
    "action": "https://docs.google.com/forms/d/e/1FAIpQLSc0UBT6XOjxe24wxWmGk8FrO6U44yFcR5n_3zkBwlHSXaMhVQ/viewform",
    "fields": [
@@ -30525,6 +29527,799 @@
      "title": "メッセージ",
      "type": 1,
      "entry": 1602183538,
+     "required": false,
+     "options": []
+    }
+   ]
+  },
+  "https://forms.gle/QVdb8QrdgdtyLizeA": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLScyqg32DCrp3APFei6Ww1BKt-FpbB2zylAVWWGMq-1rMfMiIQ/viewform",
+   "fields": [
+    {
+     "title": "姓（漢字）",
+     "type": 0,
+     "entry": 1218484217,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "名（漢字）",
+     "type": 0,
+     "entry": 258178974,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お名前（ふりがな）",
+     "type": 0,
+     "entry": 1105181293,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "申し込み参加日",
+     "type": 4,
+     "entry": 110156010,
+     "required": true,
+     "options": [
+      "【第17回】2026年9月9日（水）10:00～12:00（申込〆切：9/7（月）23:59）",
+      "【第18回】2026年10月14日（水）10:00～12:00（申込〆切：10/12（月）23:59）",
+      "【第19回】2026年11月11日（水）10:00～12:00（申込〆切：11/9（月）23:59）",
+      "【第20回】2026年12月9日（水）10:00～12:00（申込〆切：12/7（月）23:59）"
+     ]
+    },
+    {
+     "title": "【ゲスト参加の方へ】招待者のお名前をご記入ください。",
+     "type": 0,
+     "entry": 2130679527,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "【ニーズマッチ会員のみ】ニーズマッチ会員ID（数字のみ)",
+     "type": 0,
+     "entry": 1585893947,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "【ニーズマッチ会員のみ】ニーズマッチ所属支部名（支部役員の方は運営をしている支部名を入力ください）",
+     "type": 0,
+     "entry": 269278142,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "【ニーズマッチ会員のみ】会員属性",
+     "type": 4,
+     "entry": 1054133444,
+     "required": false,
+     "options": [
+      "会員",
+      "準役員",
+      "主催",
+      "幹事",
+      "事務局長"
+     ]
+    },
+    {
+     "title": "会社名（屋号、ビジネスネームなど）",
+     "type": 0,
+     "entry": 1837471274,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "業種・仕事内容（飲食業、講師業、士業などわかりやすい言葉でお願いします）",
+     "type": 0,
+     "entry": 1805393496,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "希望紹介先\nどのような方（業種、業界、職種、お客様のイメージ）とつながりたいですか？例えば、「起業1年目の個人事業主」など具体的に記載していただくとより紹介が出やすくなります。",
+     "type": 1,
+     "entry": 1738773135,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "FacebookのURL （もしくはアカウント名など、検索できるもの）※既に主催、事務局長のいずれかとFacebookで繋がっている方は不要です）\nニーズマッチではFacebookのメッセンジャー機能を使って連絡を行います。\n主催または事務局長とFacebookでお友達になってください。",
+     "type": 0,
+     "entry": 1781667907,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "禁止事項とキャンセルポリシーについて\n【禁止事項】　 ※以下はニーズマッチでお会いした方に後日の案内も禁止\n（1）MLM、ネットワークビジネスの代理店募集、商品説明\n（2）FX、先物取引、金融商品全般（※金融商品を扱えるのは、幹事の方（保険）の方のみとご理解ください） \n\n【キャンセルポリシー】\n月例会の3日前までであればキャンセル料金はかかりません。開催日時まで残り48時間を切ったタイミングで100%のキャンセル料金が発生します。（ただし体調不良などやむを得ない場合を除く）",
+     "type": 2,
+     "entry": 1504364441,
+     "required": true,
+     "options": [
+      "確認しました"
+     ]
+    }
+   ]
+  },
+  "https://forms.gle/Lnprp1FJYujhrMyw9": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLSdjM-1qlyrs3bJ8H3bN9od7L554WBUBRAQF0U5tprCxMl7TlA/viewform",
+   "fields": [
+    {
+     "title": "開催日",
+     "type": 4,
+     "entry": 1035060768,
+     "required": true,
+     "options": [
+      "2026/11/11",
+      "2026/12/09"
+     ]
+    },
+    {
+     "title": "ニーズマッチＩＤ",
+     "type": 0,
+     "entry": 995308934,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お名前　【姓】",
+     "type": 0,
+     "entry": 1761185162,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お名前　【名】",
+     "type": 0,
+     "entry": 1163055992,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "フリガナ（カタカナ）",
+     "type": 0,
+     "entry": 648940615,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "所属支部または主催支部",
+     "type": 2,
+     "entry": 1635963646,
+     "required": true,
+     "options": [
+      "ゲスト（ゲスト参加は合計2回までです）",
+      "pink elephant支部",
+      "商売繁盛支部",
+      "やまとなにわともあれ支部",
+      "トライスター支部"
+     ]
+    },
+    {
+     "title": "属性",
+     "type": 3,
+     "entry": 1211697822,
+     "required": true,
+     "options": [
+      "会員",
+      "準役員",
+      "役員",
+      "幹事候補",
+      "ゲスト",
+      "不明"
+     ]
+    },
+    {
+     "title": "ご紹介者",
+     "type": 0,
+     "entry": 737185730,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "会社名（屋号）",
+     "type": 2,
+     "entry": 412663034,
+     "required": true,
+     "options": [
+      "前回と同じ"
+     ]
+    },
+    {
+     "title": "業種",
+     "type": 2,
+     "entry": 1402888101,
+     "required": true,
+     "options": [
+      "前回と同じ"
+     ]
+    },
+    {
+     "title": "業種詳細",
+     "type": 2,
+     "entry": 1841634738,
+     "required": true,
+     "options": [
+      "前回と同じ"
+     ]
+    },
+    {
+     "title": "希望提携先",
+     "type": 2,
+     "entry": 861097520,
+     "required": true,
+     "options": [
+      "前回と同じ"
+     ]
+    },
+    {
+     "title": "携帯電話 ※参加者名簿に記載されません",
+     "type": 0,
+     "entry": 1054501570,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "懇親会参加（13：15～14：30）",
+     "type": 2,
+     "entry": 1323530847,
+     "required": true,
+     "options": [
+      "月例会＆懇親会※懇親会費は当日現金払いで領収書を発行します",
+      "月例会のみ※役員への事前連絡をお願いします"
+     ]
+    },
+    {
+     "title": "Facebookアカウント",
+     "type": 0,
+     "entry": 23745680,
+     "required": true,
+     "options": []
+    }
+   ]
+  },
+  "https://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/edit": {
+   "action": "https://docs.google.com/forms/d/1TtTEZGlbB4gPko_MlTEuWeb4asPHs8KO-QYGWnVwAFU/viewform",
+   "fields": [
+    {
+     "title": "ゲストの方はご一読ください。\n【ゲスト参加される方へ】NM月例会（2025.6-）\n　\nゲストの方のお申込みはこちら\n\nhttps://nm2014.jp/guest/",
+     "type": 0,
+     "entry": 207741050,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "お名前（ふりがな）",
+     "type": 0,
+     "entry": 2005620554,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "業種",
+     "type": 0,
+     "entry": 1675840988,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "ニーズマッチID\nNM-○○○○",
+     "type": 1,
+     "entry": 1065046570,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "所属支部名",
+     "type": 0,
+     "entry": 1166974658,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "属性",
+     "type": 3,
+     "entry": 839337160,
+     "required": true,
+     "options": [
+      "支部統括",
+      "主催",
+      "幹事",
+      "事務局長",
+      "準会員",
+      "会員",
+      "その他"
+     ]
+    },
+    {
+     "title": "10月14日（水）１４：３０～１６：３０",
+     "type": 2,
+     "entry": 1206802945,
+     "required": true,
+     "options": [
+      "参加",
+      "不参加",
+      "見学"
+     ]
+    },
+    {
+     "title": "懇親会（税込4,000円）※キャンセルは3日前まで。それ以降はキャンセル料が発生します。",
+     "type": 2,
+     "entry": 487070755,
+     "required": true,
+     "options": [
+      "出席",
+      "欠席"
+     ]
+    },
+    {
+     "title": "紹介者",
+     "type": 0,
+     "entry": 238961367,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "facebookページアドレス",
+     "type": 0,
+     "entry": 500521388,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "受講済み研修　※会員は☆印は必須となっております。ご自身のビジネスにプラスになりますので、ぜひお早めにご受講されますことをお勧めいたします。",
+     "type": 4,
+     "entry": 1996100747,
+     "required": false,
+     "options": [
+      "☆スタートアップ研修",
+      "☆商談研修",
+      "☆フロントエンド研修",
+      "☆テーブルリーダー研修",
+      "支部集客研修",
+      "運営研修",
+      "Webマーケティング研修"
+     ]
+    },
+    {
+     "title": "交流、商談、取引エピソードなど",
+     "type": 1,
+     "entry": 1538168665,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "今後の例会参加予定（毎月第２水曜日\n１４：３０～１６：３０ ）\nご入力いただきましたら、出席扱いとさせていただきます。よろしくお願いいたします。",
+     "type": 4,
+     "entry": 73043849,
+     "required": false,
+     "options": [
+      "11月11日"
+     ]
+    }
+   ]
+  },
+  "https://forms.gle/M1bv767zQURLGyzG8": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLScESIAg-9vlZ1xA7jCinkWA73T7bcCyPJEW7LE9XjUPvJ768w/viewform",
+   "fields": [
+    {
+     "title": "参加希望日時（時間はすべて15:00～17:00)",
+     "type": 4,
+     "entry": 1079069748,
+     "required": true,
+     "options": [
+      "11月11日",
+      "12月9日",
+      "1月13日",
+      "2月10日",
+      "3月10日",
+      "4月14日"
+     ]
+    },
+    {
+     "title": "お名前（ビジネスネーム可）",
+     "type": 0,
+     "entry": 2092238618,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "フリガナ",
+     "type": 0,
+     "entry": 1166017377,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "Facebookアカウント\n（参加者用スレッドへご招待いたします。主催者より友達申請をさせていただきます。岡崎と繋がっている方は不要）",
+     "type": 0,
+     "entry": 1551113071,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "ニーズマッチ会員番号\n（不明の方は「不明」とご記入下さい）",
+     "type": 0,
+     "entry": 479301265,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "所属支部\n（記載例：〇〇支部会員）",
+     "type": 0,
+     "entry": 1534796285,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "役員をしている支部\n（運営されている支部がある方のみ。記載例：〇〇支部事務局長、〇〇支部主催）",
+     "type": 0,
+     "entry": 776986870,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "見学参加の方はチェックを入れてください\n【見学について】\n※テーブルに入らずに見学のみです。幹事が登録されている支部を保険の方が雰囲気を見たい、2回以上他支部に参加したが支部を入会する支部が決められない方のための制度です。",
+     "type": 4,
+     "entry": 1370904156,
+     "required": false,
+     "options": [
+      "見学参加です"
+     ]
+    },
+    {
+     "title": "会社名（屋号）",
+     "type": 0,
+     "entry": 1401317052,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "業種",
+     "type": 0,
+     "entry": 1462192443,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "業務内容（300文字以内で、できるだけ具体的にご記載ください）",
+     "type": 1,
+     "entry": 1242526853,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "希望紹介先（直接的な顧客候補、協業可能な方をご記載ください）※連続でご参加の場合は先月と同じでも可！",
+     "type": 1,
+     "entry": 271815604,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "ラブフォーティー支部では「ドタキャンしない文化」を大切にしております。定例会開催日時より48時間以内での参加キャンセルは極力お控えください。（ただしご家庭の事情や体調面、緊急を要す場合もあるかと思いますのでその際は主催または事務局まで直接ご連絡ください）\n※48時間以内のキャンセルの場合、ニーズマッチ本部の定めるキャンセル料が発生します。",
+     "type": 2,
+     "entry": 559059626,
+     "required": true,
+     "options": [
+      "確認しました"
+     ]
+    },
+    {
+     "title": "懇親会（17:00過ぎ～19:00頃）参加費￥5,000前後(飲み放題)",
+     "type": 4,
+     "entry": 1540716890,
+     "required": false,
+     "options": [
+      "参加",
+      "不参加",
+      "懇親会のみ"
+     ]
+    },
+    {
+     "title": "ランチ会（12:30～14:30）参加費：ご自身の飲食代",
+     "type": 4,
+     "entry": 1969001636,
+     "required": false,
+     "options": [
+      "参加",
+      "不参加",
+      "ランチ会のみ"
+     ]
+    },
+    {
+     "title": "お問い合わせ等\n（ご質問やご連絡事項等ございましたら、ご記入下さい）",
+     "type": 0,
+     "entry": 1876775067,
+     "required": false,
+     "options": []
+    }
+   ]
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLSeD0kVAJ1lNwXlyVKfdz3tbm4hABnrnfMesYm4k1AlMEqdw8g/viewform",
+   "fields": [
+    {
+     "title": "参加希望日（毎月第2水曜日 15:00~17:00）",
+     "type": 4,
+     "entry": 1224288953,
+     "required": true,
+     "options": [
+      "2026年11月11日水（リアル＠吉祥寺）",
+      "2026年12月9日水（リアル＠吉祥寺）",
+      "2027年1月13日水（リアル＠吉祥寺）"
+     ]
+    },
+    {
+     "title": "NM ID会員番号（必ずご記入ください）　※NM〇〇〇〇←数字が入ります。本部からのメールに記載されています。NMを入れず、数字のみでご記入ください",
+     "type": 0,
+     "entry": 149688473,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "姓",
+     "type": 0,
+     "entry": 1380684319,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "名",
+     "type": 0,
+     "entry": 1874495284,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "ふりがな",
+     "type": 0,
+     "entry": 1631241017,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "所属支部名",
+     "type": 0,
+     "entry": 672266626,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "属性",
+     "type": 2,
+     "entry": 615381268,
+     "required": true,
+     "options": [
+      "アナザー支部準役員",
+      "アナザー支部会員",
+      "他支部役員",
+      "他支部準役員",
+      "他支部会員"
+     ]
+    },
+    {
+     "title": "Facebookのアカウント　例：https://www.facebook.com/yuki.asakura.35/　 　\n役員からお友達申請させていただきます。分からない場合は登録名をお書きください",
+     "type": 0,
+     "entry": 1203147369,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "電話番号",
+     "type": 0,
+     "entry": 2110208635,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "会社名（または屋号）",
+     "type": 0,
+     "entry": 1632244191,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "業種　※できるだけ詳細がわかるような表記を推奨いたします。例）オンラインマーケティングコンサルタント",
+     "type": 0,
+     "entry": 744000470,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "懇親会への参加（当日現金でお支払いください。お釣りがないようにご準備ください）　※懇親会については今月のみ。来月以降は追って確認させていただきます",
+     "type": 2,
+     "entry": 248310250,
+     "required": true,
+     "options": [
+      "参加 4,000円",
+      "不参加"
+     ]
+    },
+    {
+     "title": "キャンセルポリシーに同意する　　月例会・懇親会の3日前まであればキャンセル料金はかかりません。月例会、懇親会ともに、開催日時まで残り48時間以内の場合は100%のキャンセル料金が発生します",
+     "type": 2,
+     "entry": 1421543851,
+     "required": true,
+     "options": [
+      "同意しました"
+     ]
+    }
+   ]
+  },
+  "https://forms.gle/cpytKDVKZ3Sfw7KR9": null,
+  "https://forms.gle/RKPfvJ8jamSkVzTL7": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfsI68jjIAOrFY_-ihfODFnSALJkX6EV69aeKhcCJ2Wi0qttA/viewform",
+   "fields": [
+    {
+     "title": "会員ID（ゲスト様は「ゲスト」とご記入ください）",
+     "type": 0,
+     "entry": 667832051,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お名前",
+     "type": 0,
+     "entry": 347022658,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お名前（ふりがな）",
+     "type": 0,
+     "entry": 1800623726,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "所属支部（ゲスト様は「紹介者のお名前」をご記入下さい）",
+     "type": 0,
+     "entry": 1885397527,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "属性（入会前の方は、ゲストになります。）",
+     "type": 3,
+     "entry": 1324794098,
+     "required": true,
+     "options": [
+      "主催",
+      "幹事",
+      "事務局長",
+      "準役員",
+      "会員",
+      "ゲスト",
+      "見学"
+     ]
+    },
+    {
+     "title": "参加日時",
+     "type": 4,
+     "entry": 1014651819,
+     "required": true,
+     "options": [
+      "2026/11/11㈬17:30～19:30",
+      "2026/12/9㈬17:30～19:30",
+      "2027/1/13㈬17:30～19:30"
+     ]
+    },
+    {
+     "title": "FacebookプロフィールURL",
+     "type": 0,
+     "entry": 1377230354,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "あなたのお仕事",
+     "type": 0,
+     "entry": 2085536248,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "『今回の参加目的の1番目の理由』は、どれに近いですか？",
+     "type": 2,
+     "entry": 710569586,
+     "required": true,
+     "options": [
+      "人脈づくり",
+      "選択肢直接的集客（セミナーやイベント・商品の告知や宣伝）",
+      "交流会に慣れること",
+      "テストマーケティング",
+      "協業出来る仲間探し",
+      "活動地域の拡大（自分が住んでいるのと違うエリアの方と知り合いたい）"
+     ]
+    },
+    {
+     "title": "『その次の理由』は、どれに近いですか？",
+     "type": 2,
+     "entry": 1263878402,
+     "required": true,
+     "options": [
+      "人脈づくり",
+      "選択肢直接的集客（セミナーやイベント・商品の告知や宣伝）",
+      "交流会に慣れること",
+      "テストマーケティング",
+      "協業出来る仲間探し",
+      "活動地域の拡大（自分が住んでいるのと違うエリアの方と知り合いたい）"
+     ]
+    },
+    {
+     "title": "その上で、今回のテーブルでどんな方と繋がれたら嬉しいですか？（例１：弁護士　例２：30代女性　例３：マンガ好きな方）",
+     "type": 0,
+     "entry": 1551649346,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "ご参加を決めた理由を教えてください",
+     "type": 2,
+     "entry": 74580506,
+     "required": true,
+     "options": [
+      "①佐々木に誘われた",
+      "②東海林に誘われた",
+      "③工藤に誘われた",
+      "④まだ参加したことがなかったから。",
+      "⑤以前参加してよかったから。",
+      "⑥知人からオススメされた。"
+     ]
+    },
+    {
+     "title": "『⑤以前参加してよかったから』を選んだ方、それはどのような点ですか？（複数可）",
+     "type": 4,
+     "entry": 474909619,
+     "required": true,
+     "options": [
+      "会のコンセプトに共感した。",
+      "主催&事務局長のコンビプレーが良かった。",
+      "仕事に繋がった。",
+      "繋がりたい人と出会えた。",
+      "定例会後のフォローがよかった。"
+     ]
+    },
+    {
+     "title": "『⑥知人からオススメされた』を選んだ方、どなたからの紹介ですか？",
+     "type": 0,
+     "entry": 799941192,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "当支部では「1on1シートの提出」を必須とさせていただいております。提出は定例会3日前（日曜日）の18時までに提出をお願い致します。ダウンロードはこちら→https://nm2014.jp/onetopi/",
+     "type": 2,
+     "entry": 1118811900,
+     "required": true,
+     "options": [
+      "確認しました"
+     ]
+    },
+    {
+     "title": "月例会後の懇親会に参加しますか？",
+     "type": 2,
+     "entry": 122795942,
+     "required": true,
+     "options": [
+      "参加します🍻",
+      "残念ながら不参加です"
+     ]
+    },
+    {
+     "title": "皆様は“ビジネスマン”です！！ \n お互いに有意義な時間にしていきたいので、当日は以下を守れる方にご参加いただいてます。\n①遅刻がないよう5分前に受付終了ください（受付は17:15から可能）\n②明らかな二日酔いでのご参加はお控えください\n③途中離席はお控えいただいております",
+     "type": 2,
+     "entry": 187409033,
+     "required": true,
+     "options": [
+      "承知しました。",
+      "出来ないかも...➡参加ではなく、見学が可能です"
+     ]
+    },
+    {
+     "title": "コメント・ご質問（ゲスト様は、不安な点があればお書きください）",
+     "type": 1,
+     "entry": 1585623408,
      "required": false,
      "options": []
     }
