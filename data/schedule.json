@@ -1,14 +1,6 @@
 {
- "generated_at": "2026-12-13T17:59:40+09:00",
+ "generated_at": "2026-12-14T18:23:07+09:00",
  "events": [
-  {
-   "date": "2026-12-13",
-   "time": "10:00",
-   "name": "はじめの一歩",
-   "url": "https://nm2014.jp/shibu/mt239712/",
-   "area": "ネット(東京・埼玉)",
-   "stars": 1
-  },
   {
    "date": "2026-12-14",
    "time": "10:00",
@@ -4307,20 +4299,6 @@
   }
  ],
  "details": {
-  "https://nm2014.jp/shibu/mt239712/": {
-   "date": "2026-12-13",
-   "deadline_text": "24時間前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 1,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://forms.gle/1y476VD2EBCsoTCF7"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://forms.gle/1y476VD2EBCsoTCF7",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://forms.gle/1y476VD2EBCsoTCF7"
-  },
   "https://nm2014.jp/shibu/mt239715/": {
    "date": "2026-12-14",
    "deadline_text": "2日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
@@ -12148,140 +12126,6 @@
   }
  },
  "forms": {
-  "https://forms.gle/1y476VD2EBCsoTCF7": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfyHk98EsaM_gbDZTE_gF2b_zA3-LZ2JGEWccsIJ-iTv9BE7w/viewform",
-   "fields": [
-    {
-     "title": "開催日",
-     "type": 4,
-     "entry": 881228894,
-     "required": true,
-     "options": [
-      "10月11日(日) 10時〜12時",
-      "11月8日(日) 10時～12時",
-      "12月13日(日) 10時〜12時"
-     ]
-    },
-    {
-     "title": "お名前",
-     "type": 0,
-     "entry": 81226529,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "フリガナ",
-     "type": 0,
-     "entry": 1307311956,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お住まいの都道府県",
-     "type": 3,
-     "entry": 344502702,
-     "required": true,
-     "options": [
-      "北海道",
-      "青森県",
-      "岩手県",
-      "宮城県",
-      "秋田県",
-      "山形県",
-      "福島県",
-      "茨城県",
-      "栃木県",
-      "群馬県",
-      "埼玉県",
-      "千葉県",
-      "東京都",
-      "神奈川県",
-      "新潟県",
-      "富山県",
-      "石川県",
-      "福井県",
-      "山梨県",
-      "長野県",
-      "岐阜県",
-      "静岡県",
-      "愛知県",
-      "三重県",
-      "滋賀県",
-      "京都府",
-      "大阪府",
-      "兵庫県",
-      "奈良県",
-      "和歌山県",
-      "鳥取県",
-      "島根県",
-      "岡山県",
-      "広島県",
-      "山口県",
-      "徳島県",
-      "香川県",
-      "愛媛県",
-      "高知県",
-      "福岡県",
-      "佐賀県",
-      "長崎県",
-      "熊本県",
-      "大分県",
-      "宮崎県",
-      "鹿児島県",
-      "沖縄県",
-      "海外"
-     ]
-    },
-    {
-     "title": "ニーズマッチID",
-     "type": 0,
-     "entry": 1138926952,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "所属支部",
-     "type": 0,
-     "entry": 314643188,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "役員をされている支部（あれば）",
-     "type": 0,
-     "entry": 1018450004,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "役職",
-     "type": 2,
-     "entry": 1304647774,
-     "required": true,
-     "options": [
-      "一般会員",
-      "準役員",
-      "主催",
-      "幹事",
-      "事務局長"
-     ]
-    },
-    {
-     "title": "FacebookアカウントURL",
-     "type": 0,
-     "entry": 1253795663,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "業種",
-     "type": 1,
-     "entry": 1260298992,
-     "required": true,
-     "options": []
-    }
-   ]
-  },
   "https://docs.google.com/forms/d/e/1FAIpQLSfJTygRwDKNnd4CAb7oG_BXX6Ajx9QnYy1vxNqHQaQZe_RZ8w/viewform": {
    "action": "https://docs.google.com/forms/d/e/1FAIpQLSfJTygRwDKNnd4CAb7oG_BXX6Ajx9QnYy1vxNqHQaQZe_RZ8w/viewform",
    "fields": [
@@ -26533,6 +26377,140 @@
      "type": 1,
      "entry": 1866852778,
      "required": false,
+     "options": []
+    }
+   ]
+  },
+  "https://forms.gle/1y476VD2EBCsoTCF7": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfyHk98EsaM_gbDZTE_gF2b_zA3-LZ2JGEWccsIJ-iTv9BE7w/viewform",
+   "fields": [
+    {
+     "title": "開催日",
+     "type": 4,
+     "entry": 881228894,
+     "required": true,
+     "options": [
+      "10月11日(日) 10時〜12時",
+      "11月8日(日) 10時～12時",
+      "12月13日(日) 10時〜12時"
+     ]
+    },
+    {
+     "title": "お名前",
+     "type": 0,
+     "entry": 81226529,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "フリガナ",
+     "type": 0,
+     "entry": 1307311956,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お住まいの都道府県",
+     "type": 3,
+     "entry": 344502702,
+     "required": true,
+     "options": [
+      "北海道",
+      "青森県",
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "山形県",
+      "福島県",
+      "茨城県",
+      "栃木県",
+      "群馬県",
+      "埼玉県",
+      "千葉県",
+      "東京都",
+      "神奈川県",
+      "新潟県",
+      "富山県",
+      "石川県",
+      "福井県",
+      "山梨県",
+      "長野県",
+      "岐阜県",
+      "静岡県",
+      "愛知県",
+      "三重県",
+      "滋賀県",
+      "京都府",
+      "大阪府",
+      "兵庫県",
+      "奈良県",
+      "和歌山県",
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "広島県",
+      "山口県",
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県",
+      "福岡県",
+      "佐賀県",
+      "長崎県",
+      "熊本県",
+      "大分県",
+      "宮崎県",
+      "鹿児島県",
+      "沖縄県",
+      "海外"
+     ]
+    },
+    {
+     "title": "ニーズマッチID",
+     "type": 0,
+     "entry": 1138926952,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "所属支部",
+     "type": 0,
+     "entry": 314643188,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "役員をされている支部（あれば）",
+     "type": 0,
+     "entry": 1018450004,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "役職",
+     "type": 2,
+     "entry": 1304647774,
+     "required": true,
+     "options": [
+      "一般会員",
+      "準役員",
+      "主催",
+      "幹事",
+      "事務局長"
+     ]
+    },
+    {
+     "title": "FacebookアカウントURL",
+     "type": 0,
+     "entry": 1253795663,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "業種",
+     "type": 1,
+     "entry": 1260298992,
+     "required": true,
      "options": []
     }
    ]
