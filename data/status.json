@@ -1,15 +1,15 @@
 {
  "ok": true,
- "checked_at": "2026-12-16T18:27:00+09:00",
- "message": "522件の月例会を取り込みました",
+ "checked_at": "2026-12-17T10:43:08+09:00",
+ "message": "509件の月例会を取り込みました",
  "warnings": [
-  "form https://forms.gle/78gtirS9o11VxWyM6: HTTP Error 401: Unauthorized",
   "form https://forms.gle/rkGwRFgBu8iCYAuB6: HTTP Error 401: Unauthorized",
   "form https://forms.gle/b49rZ6rxVfA5y2mW7: HTTP Error 401: Unauthorized",
-  "form https://forms.gle/cpytKDVKZ3Sfw7KR9: list index out of range"
+  "form https://forms.gle/cpytKDVKZ3Sfw7KR9: list index out of range",
+  "form https://forms.gle/78gtirS9o11VxWyM6: HTTP Error 401: Unauthorized"
  ],
- "events": 522,
- "branches": 522,
+ "events": 509,
+ "branches": 509,
  "failed_details": 0,
  "google_forms": 153,
  "forms_readable": 149
