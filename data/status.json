@@ -1,17 +1,18 @@
 {
  "ok": true,
- "checked_at": "2026-12-18T09:16:16+09:00",
- "message": "497件の月例会を取り込みました",
+ "checked_at": "2026-12-19T09:08:21+09:00",
+ "message": "486件の月例会を取り込みました",
  "warnings": [
-  "https://nm2014.jp/shibu/mt242566/: HTTP Error 500: Internal Server Error",
+  "https://nm2014.jp/shibu/mt242334/: HTTP Error 500: Internal Server Error",
+  "https://nm2014.jp/shibu/mt242335/: HTTP Error 500: Internal Server Error",
   "form https://forms.gle/rkGwRFgBu8iCYAuB6: HTTP Error 401: Unauthorized",
   "form https://forms.gle/b49rZ6rxVfA5y2mW7: HTTP Error 401: Unauthorized",
   "form https://forms.gle/cpytKDVKZ3Sfw7KR9: list index out of range",
   "form https://forms.gle/78gtirS9o11VxWyM6: HTTP Error 401: Unauthorized"
  ],
- "events": 497,
- "branches": 497,
- "failed_details": 1,
+ "events": 486,
+ "branches": 486,
+ "failed_details": 2,
  "google_forms": 154,
  "forms_readable": 150
 }
