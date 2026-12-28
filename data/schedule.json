@@ -1,22 +1,6 @@
 {
- "generated_at": "2026-12-27T09:24:22+09:00",
+ "generated_at": "2026-12-28T09:41:57+09:00",
  "events": [
-  {
-   "date": "2026-12-27",
-   "time": "09:30",
-   "name": "感謝むげんだい",
-   "url": "https://nm2014.jp/shibu/mt244202/",
-   "area": "ネット(京都)",
-   "stars": 2
-  },
-  {
-   "date": "2026-12-27",
-   "time": "14:30",
-   "name": "フュージョン",
-   "url": "https://nm2014.jp/shibu/mt244203/",
-   "area": "東京都",
-   "stars": 2
-  },
   {
    "date": "2026-12-28",
    "time": "13:00",
@@ -3451,35 +3435,6 @@
   }
  ],
  "details": {
-  "https://nm2014.jp/shibu/mt244202/": {
-   "date": "2026-12-27",
-   "deadline_text": "3日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 3,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "google",
-   "apply_target": "https://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform"
-  },
-  "https://nm2014.jp/shibu/mt244203/": {
-   "date": "2026-12-27",
-   "station": "練馬",
-   "deadline_text": "24時間前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
-   "deadline_days": 1,
-   "guest_deadline_days": 3,
-   "apply_urls": [
-    "https://yoyacoo.jp/customer/lp/l8W69622fbba3f8b"
-   ],
-   "apply_note": "会員・役員の方は下記リンクより、役員へ直接お申し込みください。\nhttps://yoyacoo.jp/customer/lp/l8W69622fbba3f8b",
-   "apply_mail": false,
-   "apply_mailto_link": false,
-   "apply_type": "form",
-   "apply_target": "https://yoyacoo.jp/customer/lp/l8W69622fbba3f8b"
-  },
   "https://nm2014.jp/shibu/mt244204/": {
    "date": "2026-12-28",
    "deadline_text": "2日前\n\n ※ゲストの方の参加申し込み締切は、3日前となります。",
@@ -9732,101 +9687,6 @@
   }
  },
  "forms": {
-  "https://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform": {
-   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform",
-   "fields": [
-    {
-     "title": "参加日をお選びください。",
-     "type": 3,
-     "entry": 1491680784,
-     "required": true,
-     "options": [
-      "2026年9月27日（日）第7回",
-      "2026年10月25日（日）第8回",
-      "2026年11月22日（日）第8回"
-     ]
-    },
-    {
-     "title": "会員の方はニーズマッチID(数字のみ)をご記入ください。\nゲストの方はなしとご入力ください。",
-     "type": 0,
-     "entry": 1265044522,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "お名前（姓）",
-     "type": 0,
-     "entry": 1982911621,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "お名前（名）\n(こちらに記載のお名前を名簿にそのまま載せます)",
-     "type": 0,
-     "entry": 248121273,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "ふりがな　フルネーム",
-     "type": 0,
-     "entry": 2067899522,
-     "required": true,
-     "options": []
-    },
-    {
-     "title": "役職(主催、事務局、準役員、会員、ゲスト、幹事)",
-     "type": 2,
-     "entry": 573926997,
-     "required": true,
-     "options": [
-      "主催",
-      "幹事",
-      "事務局",
-      "準役員",
-      "会員",
-      "ゲスト"
-     ]
-    },
-    {
-     "title": "所属支部または主催支部\n※「支部」は省いてください。\n※ゲストの方は「なし」とご記入ください。\n*\n主催支部のある方は主催支部の名前をご記入ください。",
-     "type": 0,
-     "entry": 1816444020,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "肩書き・業種\n  ご自身のビジネスがわかる内容をご記入ください。（会社名もあればご記入ください。）\n名簿、紹介スライドに反映いたします。",
-     "type": 2,
-     "entry": 1671276754,
-     "required": true,
-     "options": [
-      "前回と同じ"
-     ]
-    },
-    {
-     "title": "限定回答【ゲスト様 ＆ 初参加の他支部会員様のみ回答】\nご紹介者のお名前をご記入ください。（主催や事務局長からの紹介の場合も）",
-     "type": 0,
-     "entry": 1913728240,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "限定回答【ゲスト様 ＆ 初参加の他支部会員様のみ回答】\n\nfacebookのアカウントURLをこちらに添付してください。\n※ニーズマッチではfacebookアカウントが必須となります。\n※主催、福谷佳衣子、事務局澤田真由美よりお友達申請とご連絡を差し上げます。",
-     "type": 0,
-     "entry": 144887463,
-     "required": false,
-     "options": []
-    },
-    {
-     "title": "連絡事項等あればこちらにご記入ください",
-     "type": 1,
-     "entry": 1525044739,
-     "required": false,
-     "options": []
-    }
-   ]
-  },
   "https://forms.gle/mxPtC2GBBZLFy6QC9": {
    "action": "https://docs.google.com/forms/d/e/1FAIpQLScyzU5PU4urvJafqnI79Mc-gpRQremGjeL31QmPu8XB79d4Uw/viewform",
    "fields": [
@@ -24454,6 +24314,101 @@
       "不参加",
       "未定"
      ]
+    }
+   ]
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform": {
+   "action": "https://docs.google.com/forms/d/e/1FAIpQLSfE5dF6hh9uqGi9Oby-1CyFN7CSPc6SQmW24sbvy08PfNxDzA/viewform",
+   "fields": [
+    {
+     "title": "参加日をお選びください。",
+     "type": 3,
+     "entry": 1491680784,
+     "required": true,
+     "options": [
+      "2026年9月27日（日）第7回",
+      "2026年10月25日（日）第8回",
+      "2026年11月22日（日）第8回"
+     ]
+    },
+    {
+     "title": "会員の方はニーズマッチID(数字のみ)をご記入ください。\nゲストの方はなしとご入力ください。",
+     "type": 0,
+     "entry": 1265044522,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "お名前（姓）",
+     "type": 0,
+     "entry": 1982911621,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "お名前（名）\n(こちらに記載のお名前を名簿にそのまま載せます)",
+     "type": 0,
+     "entry": 248121273,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "ふりがな　フルネーム",
+     "type": 0,
+     "entry": 2067899522,
+     "required": true,
+     "options": []
+    },
+    {
+     "title": "役職(主催、事務局、準役員、会員、ゲスト、幹事)",
+     "type": 2,
+     "entry": 573926997,
+     "required": true,
+     "options": [
+      "主催",
+      "幹事",
+      "事務局",
+      "準役員",
+      "会員",
+      "ゲスト"
+     ]
+    },
+    {
+     "title": "所属支部または主催支部\n※「支部」は省いてください。\n※ゲストの方は「なし」とご記入ください。\n*\n主催支部のある方は主催支部の名前をご記入ください。",
+     "type": 0,
+     "entry": 1816444020,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "肩書き・業種\n  ご自身のビジネスがわかる内容をご記入ください。（会社名もあればご記入ください。）\n名簿、紹介スライドに反映いたします。",
+     "type": 2,
+     "entry": 1671276754,
+     "required": true,
+     "options": [
+      "前回と同じ"
+     ]
+    },
+    {
+     "title": "限定回答【ゲスト様 ＆ 初参加の他支部会員様のみ回答】\nご紹介者のお名前をご記入ください。（主催や事務局長からの紹介の場合も）",
+     "type": 0,
+     "entry": 1913728240,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "限定回答【ゲスト様 ＆ 初参加の他支部会員様のみ回答】\n\nfacebookのアカウントURLをこちらに添付してください。\n※ニーズマッチではfacebookアカウントが必須となります。\n※主催、福谷佳衣子、事務局澤田真由美よりお友達申請とご連絡を差し上げます。",
+     "type": 0,
+     "entry": 144887463,
+     "required": false,
+     "options": []
+    },
+    {
+     "title": "連絡事項等あればこちらにご記入ください",
+     "type": 1,
+     "entry": 1525044739,
+     "required": false,
+     "options": []
     }
    ]
   },
